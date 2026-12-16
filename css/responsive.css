@@ -1,4 +1,18 @@
 /* Soluzione qui */
+
+/* Responsive BONUS */
+@media screen and (min-width: 576px) {
+    .presentation img {
+        float: left;
+        margin: 0 20px 10px 0;
+    }
+
+    .social-networks .btn {
+        width: 100%;
+    }
+}
+
+/* Responsive Tablet */
 @media screen and (min-width: 768px) {
     #topbar {
         justify-content: left;
@@ -40,6 +54,7 @@
     }
 }
 
+/* Responsive Desktop */
 @media screen and (min-width: 992px) {
     .recipe-name {
         font-size: 2.7em;
